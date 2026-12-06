@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pushkar Famous Temples</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color:  #F8F3E9;
+    padding: 40px 6%;
+}
+
+header {
+    text-align: center;
+    padding: 30px 10px;
+    background-color: #6b1726;
+    
+}
+
+header h1 {
+    font-size: 42px;
+    color: wheat;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    color:wheat;
+}
+
+.temple-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.temple {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.temple:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+}
+
+.temple img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.temple h1 {
+    font-size: 24px;
+    color: #6b1726;
+    padding: 18px 18px 10px;
+}
+
+.temple p {
+    font-size: 15px;
+    line-height: 1.7;
+    color:black;
+    padding: 0 18px 22px;
+}
+
+
+
+@media (max-width: 900px) {
+    .temple-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .temple-container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Famous Temples of Pushkar</h1>
+    <p>Explore the beautiful and spiritual temples of Pushkar, Rajasthan.</p>
+</header>
+
+<div class="temple-container">
+
+    <div class="temple">
+        <img src="img's/tem img/temp1.jpg" alt="Brahma Temple">
+        <h1>Brahma Temple</h1>
+        <p>Brahma Temple is one of the most famous temples in Pushkar. It is dedicated to Lord Brahma, the creator of the universe.</p>
+    </div>
+
+    <div class="temple">
+        <img src="img's/tem img/temp2.jpg" alt="Savitri Temple">
+        <h1>Savitri Temple</h1>
+        <p>Savitri Temple is located on Ratnagiri Hill. It is dedicated to Goddess Savitri and offers beautiful views of Pushkar.</p>
+    </div>
+
+    <div class="temple">
+        <img src="img's/tem img/tem3.jpg" alt="Rangji Temple">
+        <h1>Gayatri Mata Temple</h1>
+        <p>Also known as Pap Mochani Temple, this peaceful hilltop shrine is dedicated to Goddess Gayatri. It is known for its spiritual atmosphere and scenic surroundings..</p>
+    </div>
+
+    <div class="temple">
+        <img src="img's/tem img/temp4.jpg" alt="Varaha Temple">
+        <h1>Varaha Temple</h1>
+        <p>One of the oldest and largest temples in Pushkar, Varaha Temple is dedicated to Lord Vishnu's boar incarnation. Its historic architecture makes it an important attraction for visitors..</p>
+    </div>
+
+    <div class="temple">
+        <img src="img's/tem img/temp5.jpg" alt="Apteshwar Temple">
+        <h1>Rangji Temple</h1>
+        <p>Rangji Temple is famous for its unique blend of South Indian, Rajput and Mughal architectural styles. Its magnificent entrance and detailed designs make it a wonderful place to explore..</p>
+    </div>
+
+    <div class="temple">
+        <img src="img's/tem img/temp6.jpg" alt="Gayatri Temple">
+        <h1>Apteshwar Mahadev Temple</h1>
+        <p>Dedicated to Lord Shiva, this historic temple is known for its traditional architecture and sacred atmosphere. It is one of the important spiritual destinations in Pushkar.</p>
+    </div>
+
+</div>
+
+
+
+</body>
+</html>

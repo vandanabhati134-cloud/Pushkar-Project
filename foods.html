@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Famous Foods of Pushkar</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #F8F3E9;
+            color: #29221D;
+        }
+
+     
+
+        .food-header {
+            width: 100%;
+            height: 350px;
+
+            background:
+            linear-gradient(
+                rgba(40, 20, 15, 0.60),
+                rgba(40, 20, 15, 0.60)
+            ),
+            url("pushkar\ fair.avif");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+            color: white;
+        }
+
+        .food-header h1 {
+            font-size: 45px;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .food-header p {
+            font-size: 18px;
+            color: white;
+            letter-spacing: 1px;
+        }
+
+     
+
+        .food-section {
+            width: 90%;
+            margin: 50px auto;
+        }
+
+        .food-section h2 {
+            text-align: center;
+            font-size: 32px;
+            color: #6b1726;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 35px;
+            color: #6b1726;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        
+
+        .food-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+     
+
+        .food-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+
+            box-shadow: 0px 3px 10px rgba(0,0,0,0.12);
+
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-7px);
+
+            box-shadow: 0px 6px 15px rgba(0,0,0,0.20);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .food-info {
+            padding: 20px;
+        }
+
+        .food-info h3 {
+            color:#6b1726;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .food-info p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: black;
+            margin-bottom: 12px;
+        }
+
+        .food-info h4 {
+            color: #4A211F;
+            font-size: 14px;
+            margin-top: 12px;
+            line-height: 1.5;
+        }
+
+        
+
+        .food-footer {
+            width: 100%;
+            background-color: #4A211F;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 50px;
+        }
+
+        .food-footer p {
+            font-size: 14px;
+        }
+
+        
+
+        @media (max-width: 900px) {
+
+            .food-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .food-container {
+                grid-template-columns: 1fr;
+            }
+
+            .food-header {
+                height: 280px;
+                padding: 20px;
+            }
+
+            .food-header h1 {
+                font-size: 32px;
+            }
+
+            .food-header p {
+                font-size: 15px;
+            }
+
+            .food-section h2 {
+                font-size: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <div class="food-header">
+
+        <h1>Famous Foods of Pushkar</h1>
+
+        <p>Explore the Traditional Taste of Rajasthan</p>
+
+    </div>
+
+
+    <!-- Food Section -->
+
+    <div class="food-section">
+
+        <h2>Explore Pushkar's Delicious Food</h2>
+
+        <p class="intro">
+            Pushkar is famous for its delicious sweets,
+            traditional Rajasthani dishes and tasty street food.
+            Explore the amazing flavours of Pushkar.
+        </p>
+
+
+        <div class="food-container">
+
+
+            <!-- Food 1 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo1.jpg"
+                alt="Rabri Malpua">
+
+                <div class="food-info">
+
+                    <h3>Rabri Malpua</h3>
+
+                    <p>
+                        Malpua is a popular Indian sweet.
+                        It is a soft and crispy pancake dipped
+                        in sugar syrup and served with creamy rabri.
+                    </p>
+
+                    <h4>Where to Find: Local Sweet Shops, Gau Ghat</h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 2 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo2.webp"
+                alt="Dal Baati Churma">
+
+                <div class="food-info">
+
+                    <h3>Dal Baati Churma</h3>
+
+                    <p>
+                        A traditional Rajasthani dish made with
+                        baked wheat balls, spicy dal and sweet
+                        churma. It is served with desi ghee.
+                    </p>
+
+                    <h4>Where to Find: Main Market Restaurants</h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 3 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo3.webp"
+                alt="Dal Kachori">
+
+                <div class="food-info">
+
+                    <h3>Dal Kachori</h3>
+
+                    <p>
+                        A crispy and delicious Indian snack
+                        filled with spicy lentils. It is usually
+                        served with chutney or kadhi.
+                    </p>
+
+                    <h4>Where to Find: Pushkar Main Bazaar</h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 4 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo4.jpg"
+                alt="Lassi">
+
+                <div class="food-info">
+
+                    <h3>Pushkar Lassi</h3>
+
+                    <p>
+                        A refreshing and creamy yoghurt drink.
+                        It is often served in traditional clay
+                        cups and topped with fresh cream.
+                    </p>
+
+                    <h4>Where to Find: Brahma Temple Road</h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 5 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo5.webp"
+                alt="Samosa">
+
+                <div class="food-info">
+
+                    <h3>Samosa</h3>
+
+                    <p>
+                        A popular Indian street food filled
+                        with spicy potatoes and peas.
+                        It is crispy from outside and soft inside.
+                    </p>
+
+                    <h4>Where to Find: Pushkar Main Market</h4>
+
+                </div>
+
+            </div>
+
+
+            <!-- Food 6 -->
+
+            <div class="food-card">
+
+                <img src="img's/food img/foo6.jpg"
+                alt="Jalebi">
+
+                <div class="food-info">
+
+                    <h3>Jalebi</h3>
+
+                    <p>
+                        Jalebi is a popular Indian sweet
+                        made from fried batter and soaked
+                        in delicious sugar syrup.
+                    </p>
+
+                    <h4>Where to Find: Local Sweet Shops</h4>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    
+</body>
+
+</html>
